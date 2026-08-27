@@ -1,0 +1,2209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>For My Veluuu 💙</title>
+
+<style>
+
+/* ================================
+   BASIC
+================================ */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial,sans-serif;
+}
+
+body{
+    min-height:100vh;
+    overflow-x:hidden;
+
+    background:
+    radial-gradient(circle at top,#294b73,#14263d 45%,#08121f);
+
+    color:white;
+}
+
+
+/* ================================
+   FLOATING HEARTS
+================================ */
+
+.float{
+    position:fixed;
+    top:-40px;
+    pointer-events:none;
+    z-index:1;
+    animation:fall linear forwards;
+}
+
+@keyframes fall{
+
+    to{
+        transform:
+        translateY(110vh)
+        rotate(360deg);
+    }
+
+}
+
+
+/* ================================
+   SIDE QUOTES
+================================ */
+
+.side{
+
+    position:fixed;
+    top:0;
+
+    width:18%;
+    height:100vh;
+
+    overflow:hidden;
+
+    padding:18px 8px;
+
+    background:rgba(255,255,255,0.04);
+
+    z-index:2;
+}
+
+.left{
+
+    left:0;
+
+    border-right:
+    1px solid
+    rgba(135,206,235,0.25);
+}
+
+.right{
+
+    right:0;
+
+    border-left:
+    1px solid
+    rgba(135,206,235,0.25);
+}
+
+.quote{
+
+    font-size:13px;
+
+    line-height:1.7;
+
+    text-align:center;
+
+    padding:12px 5px;
+
+    margin-bottom:10px;
+
+    color:#d9f6ff;
+
+    text-shadow:
+    0 0 10px #4fc3f7;
+}
+
+
+/* ================================
+   SCREEN
+================================ */
+
+.screen{
+
+    min-height:100vh;
+
+    width:64%;
+
+    margin:auto;
+
+    display:none;
+
+    align-items:center;
+
+    justify-content:center;
+
+    text-align:center;
+
+    padding:25px;
+
+    position:relative;
+
+    z-index:3;
+}
+
+.screen.active{
+    display:flex;
+}
+
+
+/* ================================
+   MAIN BOX
+================================ */
+
+.box{
+
+    width:min(650px,100%);
+
+    padding:45px 25px;
+
+    border-radius:30px;
+
+    background:
+    rgba(255,255,255,0.10);
+
+    backdrop-filter:blur(15px);
+
+    border:
+    1px solid
+    rgba(150,220,255,0.30);
+
+    box-shadow:
+    0 0 40px
+    rgba(77,195,255,0.20);
+}
+
+h1{
+
+    font-size:
+    clamp(30px,5vw,52px);
+
+    margin-bottom:20px;
+}
+
+h2{
+    line-height:1.5;
+}
+
+p{
+
+    font-size:18px;
+
+    line-height:1.7;
+}
+
+
+/* ================================
+   BUTTONS
+================================ */
+
+.buttons{
+
+    margin-top:35px;
+
+    display:flex;
+
+    justify-content:center;
+
+    gap:20px;
+
+    flex-wrap:wrap;
+}
+
+button{
+
+    border:none;
+
+    padding:
+    15px 38px;
+
+    border-radius:50px;
+
+    font-size:18px;
+
+    font-weight:bold;
+
+    cursor:pointer;
+
+    transition:0.3s;
+}
+
+button:hover{
+    transform:scale(1.08);
+}
+
+.yes{
+
+    background:
+    linear-gradient(
+    45deg,
+    #168dcc,
+    #63d8ff
+    );
+
+    color:white;
+
+    box-shadow:
+    0 0 20px #38bdf8;
+}
+
+.no{
+
+    background:#f3f9ff;
+
+    color:#234;
+}
+
+
+/* ================================
+   PASSWORD
+================================ */
+
+.lock{
+    font-size:75px;
+}
+
+.pin-dots{
+
+    display:flex;
+
+    justify-content:center;
+
+    gap:15px;
+
+    margin:25px 0;
+}
+
+.dot{
+
+    width:17px;
+
+    height:17px;
+
+    border-radius:50%;
+
+    border:2px solid white;
+}
+
+.dot.filled{
+
+    background:#54d5ff;
+
+    box-shadow:
+    0 0 15px #54d5ff;
+}
+
+.keypad{
+
+    width:280px;
+
+    margin:20px auto;
+
+    display:grid;
+
+    grid-template-columns:
+    repeat(3,1fr);
+
+    gap:12px;
+}
+
+.key{
+
+    width:75px;
+
+    height:65px;
+
+    padding:0;
+
+    border-radius:50%;
+
+    background:
+    rgba(255,255,255,0.14);
+
+    color:white;
+
+    border:
+    1px solid
+    rgba(180,235,255,0.3);
+}
+
+.key:hover{
+    background:#249fd3;
+}
+
+
+/* ================================
+   CLOSED SCROLL
+================================ */
+
+.scroll-area{
+    text-align:center;
+}
+
+.closed-scroll{
+
+    width:360px;
+
+    height:220px;
+
+    margin:35px auto;
+
+    position:relative;
+
+    animation:
+    floatScroll 2.5s
+    ease-in-out infinite;
+
+    filter:
+    drop-shadow(
+    0 15px 25px
+    rgba(0,150,255,0.35)
+    );
+}
+
+@keyframes floatScroll{
+
+    0%,100%{
+
+        transform:
+        translateY(0)
+        rotate(-1deg);
+    }
+
+    50%{
+
+        transform:
+        translateY(-12px)
+        rotate(1deg);
+    }
+
+}
+
+.scroll-paper{
+
+    position:absolute;
+
+    left:28px;
+    right:28px;
+
+    top:28px;
+    bottom:28px;
+
+    background:
+
+    radial-gradient(
+    circle at top left,
+    rgba(255,255,255,0.9),
+    transparent 35%
+    ),
+
+    linear-gradient(
+    135deg,
+    #dff6ff,
+    #87ceeb,
+    #5bbce8,
+    #d9f5ff
+    );
+
+    border-radius:18px;
+
+    border:
+    2px solid
+    rgba(255,255,255,0.8);
+
+    box-shadow:
+
+    inset 0 0 30px
+    rgba(0,100,180,0.25),
+
+    0 0 25px
+    rgba(94,202,255,0.6);
+}
+
+.scroll-paper::before{
+
+    content:"✦";
+
+    position:absolute;
+
+    top:15px;
+    left:18px;
+
+    color:white;
+
+    font-size:35px;
+
+    text-shadow:
+    0 0 10px white;
+}
+
+.scroll-paper::after{
+
+    content:"✦";
+
+    position:absolute;
+
+    bottom:15px;
+    right:18px;
+
+    color:white;
+
+    font-size:35px;
+
+    text-shadow:
+    0 0 10px white;
+}
+
+.roller{
+
+    position:absolute;
+
+    width:100%;
+
+    height:42px;
+
+    background:
+
+    linear-gradient(
+    180deg,
+    #e7fbff,
+    #79cef3 30%,
+    #2497cf 65%,
+    #d9f8ff
+    );
+
+    border-radius:30px;
+
+    left:0;
+
+    border:
+    2px solid
+    rgba(255,255,255,0.7);
+
+    box-shadow:
+
+    0 7px 15px
+    rgba(0,60,120,0.35),
+
+    inset 0 3px 8px
+    rgba(255,255,255,0.8);
+}
+
+.roller.top{
+    top:0;
+}
+
+.roller.bottom{
+    bottom:0;
+}
+
+.scroll-seal{
+
+    position:absolute;
+
+    left:50%;
+    top:50%;
+
+    transform:
+    translate(-50%,-50%);
+
+    width:75px;
+    height:75px;
+
+    border-radius:50%;
+
+    display:flex;
+
+    align-items:center;
+    justify-content:center;
+
+    background:
+
+    radial-gradient(
+    circle at 30% 25%,
+    #e5fbff,
+    #35aee5 45%,
+    #087bb9
+    );
+
+    border:
+    4px solid #dff9ff;
+
+    box-shadow:
+
+    0 0 25px #69d7ff,
+
+    inset 0 0 15px
+    rgba(0,40,100,0.5);
+
+    font-size:30px;
+
+    z-index:5;
+}
+
+
+/* ================================
+   OPEN LETTER
+================================ */
+
+.open-letter{
+
+    width:min(680px,100%);
+
+    max-height:0;
+
+    overflow:hidden;
+
+    opacity:0;
+
+    transform:scaleY(0);
+
+    transform-origin:top;
+
+    transition:
+
+    max-height 2s ease,
+
+    opacity 1s ease,
+
+    transform 1.8s ease;
+}
+
+.open-letter.show{
+
+    max-height:5000px;
+
+    opacity:1;
+
+    transform:scaleY(1);
+}
+
+
+/* ================================
+   LETTER
+================================ */
+
+.parchment{
+
+    position:relative;
+
+    background:
+
+    radial-gradient(
+    circle at top left,
+    rgba(255,255,255,0.9),
+    transparent 30%
+    ),
+
+    linear-gradient(
+    135deg,
+    #eafaff,
+    #b9eaff 35%,
+    #83cef3 65%,
+    #dff8ff
+    );
+
+    color:#073b5c;
+
+    padding:55px 35px;
+
+    border-radius:25px;
+
+    border:
+    5px solid #3baee5;
+
+    box-shadow:
+
+    inset 0 0 40px
+    rgba(0,100,180,0.25),
+
+    0 0 45px
+    rgba(77,195,255,0.5);
+
+    overflow:hidden;
+}
+
+.parchment::before{
+
+    content:
+    "✦ ─────────── 💙 ─────────── ✦";
+
+    display:block;
+
+    margin-bottom:30px;
+
+    color:#167bb0;
+
+    font-size:22px;
+}
+
+.parchment::after{
+
+    content:
+    "✦ ─────────── ✨ ─────────── ✦";
+
+    display:block;
+
+    margin-top:30px;
+
+    color:#167bb0;
+
+    font-size:22px;
+}
+
+.parchment h1,
+.parchment h2{
+
+    color:#075b8f;
+
+    text-shadow:
+    0 2px 3px
+    rgba(255,255,255,0.7);
+}
+
+
+/* ================================
+   SONG SECTION
+================================ */
+
+.song-section{
+
+    margin-top:45px;
+
+    padding:25px 15px;
+
+    border-radius:25px;
+
+    background:
+    rgba(255,255,255,0.22);
+
+    border:
+    2px solid
+    rgba(255,255,255,0.5);
+
+    box-shadow:
+    0 0 25px
+    rgba(0,140,220,0.25);
+}
+
+.song-section h2{
+
+    color:#075b8f;
+
+    margin-bottom:15px;
+}
+
+.song-title{
+
+    font-weight:bold;
+
+    font-size:19px;
+
+    color:#075b8f;
+
+    margin:18px 0 8px;
+}
+
+audio{
+
+    width:100%;
+
+    max-width:500px;
+}
+
+
+/* ================================
+   3D MEMORY GALLERY
+================================ */
+
+.memory-section{
+
+    margin-top:55px;
+
+    padding:25px 10px;
+
+    border-radius:25px;
+
+    background:
+    rgba(255,255,255,0.18);
+
+    border:
+    2px solid
+    rgba(255,255,255,0.45);
+
+    overflow:hidden;
+}
+
+.memory-section h2{
+
+    color:#075b8f;
+
+    font-size:32px;
+
+    margin-bottom:10px;
+}
+
+.memory-section p{
+
+    color:#073b5c;
+}
+
+
+/* 3D AREA */
+
+.memory-stage{
+
+    width:100%;
+
+    height:360px;
+
+    margin:25px auto;
+
+    position:relative;
+
+    perspective:1200px;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+}
+
+.memory3d{
+
+    width:230px;
+
+    height:300px;
+
+    position:relative;
+
+    transform-style:
+    preserve-3d;
+}
+
+.memory-card{
+
+    position:absolute;
+
+    width:230px;
+
+    height:300px;
+
+    left:0;
+
+    top:0;
+
+    padding:7px;
+
+    background:white;
+
+    border-radius:20px;
+
+    box-shadow:
+    0 15px 40px
+    rgba(0,0,0,0.4);
+
+    transition:
+    transform 0.8s ease,
+    opacity 0.8s ease;
+
+    overflow:hidden;
+}
+
+.memory-card img{
+
+    width:100%;
+
+    height:100%;
+
+    object-fit:cover;
+
+    border-radius:15px;
+
+    display:block;
+}
+
+
+/* MEMORY NUMBER */
+
+.memory-number{
+
+    position:absolute;
+
+    bottom:10px;
+
+    left:50%;
+
+    transform:
+    translateX(-50%);
+
+    background:
+    rgba(0,60,100,0.75);
+
+    color:white;
+
+    padding:5px 12px;
+
+    border-radius:20px;
+
+    font-size:13px;
+
+    z-index:30;
+}
+
+
+/* GALLERY BUTTONS */
+
+.memory-buttons{
+
+    display:flex;
+
+    justify-content:center;
+
+    gap:15px;
+
+    margin-top:10px;
+}
+
+.memory-btn{
+
+    width:55px;
+
+    height:55px;
+
+    padding:0;
+
+    border-radius:50%;
+
+    background:
+    linear-gradient(
+    45deg,
+    #087bb9,
+    #54d5ff
+    );
+
+    color:white;
+
+    box-shadow:
+    0 0 15px
+    rgba(0,180,255,0.5);
+}
+
+
+/* ================================
+   FINAL MESSAGE
+================================ */
+
+.final-message{
+
+    margin-top:50px;
+
+    padding:30px 15px;
+
+    border-radius:25px;
+
+    background:
+    rgba(255,255,255,0.2);
+
+    border:
+    2px solid
+    rgba(255,255,255,0.5);
+}
+
+.final-message h2{
+
+    color:#075b8f;
+
+    font-size:30px;
+}
+
+.final-message p{
+
+    color:#073b5c;
+
+    margin-top:15px;
+}
+
+
+/* ================================
+   POPUP
+================================ */
+
+.popup{
+
+    position:fixed;
+
+    inset:0;
+
+    display:none;
+
+    align-items:center;
+
+    justify-content:center;
+
+    background:
+    rgba(0,0,0,0.85);
+
+    z-index:100;
+
+    padding:20px;
+}
+
+.popup.show{
+    display:flex;
+}
+
+.popup-box{
+
+    max-width:500px;
+
+    padding:45px 30px;
+
+    border-radius:30px;
+
+    text-align:center;
+
+    background:
+
+    linear-gradient(
+    135deg,
+    #e5f8ff,
+    #63c9f5
+    );
+
+    color:#073b5c;
+
+    border:
+    2px solid white;
+
+    box-shadow:
+    0 0 45px #38bdf8;
+}
+
+
+/* ================================
+   MOBILE
+================================ */
+
+@media(max-width:800px){
+
+    .side{
+        display:none;
+    }
+
+    .screen{
+        width:100%;
+    }
+
+    .box{
+        padding:35px 18px;
+    }
+
+    .closed-scroll{
+
+        width:290px;
+
+        height:190px;
+    }
+
+    .parchment{
+
+        padding:40px 20px;
+    }
+
+    .memory-stage{
+
+        height:330px;
+    }
+
+    .memory3d{
+
+        width:200px;
+
+        height:270px;
+    }
+
+    .memory-card{
+
+        width:200px;
+
+        height:270px;
+    }
+
+    .memory-section h2{
+
+        font-size:27px;
+    }
+
+    audio{
+
+        width:100%;
+    }
+
+}
+
+</style>
+</head>
+
+
+<body>
+
+
+<!-- =================================
+     LEFT SIDE
+================================= -->
+
+<div class="side left">
+
+<div class="quote">
+ரத்தத்தில் பிறக்கவில்லை...
+ஆனால் மனதில் பிறந்த
+என் தம்பி நீ 💙
+</div>
+
+<div class="quote">
+உறவுக்கு ரத்தம் தேவையில்லை...
+உண்மையான அன்பு இருந்தால் போதும் ❤️
+</div>
+
+<div class="quote">
+என் கூட பிறக்காத தம்பி...
+ஆனால் என் மனதில்
+என்றைக்கும் உனக்கொரு இடம் உண்டு 🫂
+</div>
+
+<div class="quote">
+சண்டை போட்டாலும்,
+கிண்டல் செய்தாலும்,
+பாசம் மட்டும் என்றும் குறையாது 💙
+</div>
+
+<div class="quote">
+சில உறவுகள்
+எதிர்பாராமல் கிடைக்கும்...
+ஆனால் வாழ்நாள் முழுவதும்
+மனதில் இருக்கும் ✨
+</div>
+
+<div class="quote">
+எனக்கு பிறக்காத தம்பி நீ...
+ஆனால் பிரியாத உறவு நீ ❤️
+</div>
+
+</div>
+
+
+<!-- =================================
+     RIGHT SIDE
+================================= -->
+
+<div class="side right">
+
+<div class="quote">
+அக்கா என்ற உறவு
+ரத்தத்தில் மட்டும் உருவாகாது...
+அன்பிலும் உருவாகும் 💙
+</div>
+
+<div class="quote">
+எவ்வளவு கிண்டல் செய்தாலும்,
+எவ்வளவு சண்டை போட்டாலும்,
+நீ என் தம்பி தான் ❤️
+</div>
+
+<div class="quote">
+நம்ம உறவுக்கு
+பெயர் தேவையில்லை...
+நம்ம பாசமே போதும் 🫂
+</div>
+
+<div class="quote">
+என் வாழ்க்கையில்
+எதிர்பாராமல் கிடைத்த
+அழகான உறவு நீ ✨
+</div>
+
+<div class="quote">
+தொல்லை கொடுப்பதும் நீ...
+தேவைப்படும் போது
+தோள் கொடுப்பதும் நீ 💙
+</div>
+
+<div class="quote">
+என் கூட பிறக்கவில்லை...
+ஆனால் என் மனதோடு
+எப்போதும் இருப்பவன் நீ ❤️
+</div>
+
+</div>
+
+
+<!-- =================================
+     SCREEN 1
+================================= -->
+
+<section class="screen active" id="questionScreen">
+
+<div class="box">
+
+<h1>Veluuu 🥺💙</h1>
+
+<p>
+Naa onta onu kekanum...
+</p>
+
+<p style="margin-top:20px;">
+Naa unna en thambi nu nenachitu iruken 💙
+</p>
+
+<h2 style="margin-top:30px;">
+But... yaru unaku favorite Akka? 🥺💗
+</h2>
+
+<div class="buttons">
+
+<button
+class="j"
+onclick="goToPassword()">
+j 💙
+</button>
+
+<button
+class="viji"
+onclick="showNo()">
+viji 😏
+</button>
+
+</div>
+
+</div>
+
+</section>
+
+
+<!-- =================================
+     SCREEN 2
+================================= -->
+
+<section
+class="screen"
+id="passwordScreen">
+
+<div class="box">
+
+<div class="lock">🔐</div>
+
+<h1>
+Secret Verification 😌
+</h1>
+
+<p>
+Okay... next stage ku poganum na<br>
+Secret 4 digit PIN enter pannu 👀
+</p>
+
+<div class="pin-dots">
+
+<div class="dot"></div>
+<div class="dot"></div>
+<div class="dot"></div>
+<div class="dot"></div>
+
+</div>
+
+<div class="keypad">
+
+<button class="key"
+onclick="enterNumber(1)">
+1
+</button>
+
+<button class="key"
+onclick="enterNumber(2)">
+2
+</button>
+
+<button class="key"
+onclick="enterNumber(3)">
+3
+</button>
+
+<button class="key"
+onclick="enterNumber(4)">
+4
+</button>
+
+<button class="key"
+onclick="enterNumber(5)">
+5
+</button>
+
+<button class="key"
+onclick="enterNumber(6)">
+6
+</button>
+
+<button class="key"
+onclick="enterNumber(7)">
+7
+</button>
+
+<button class="key"
+onclick="enterNumber(8)">
+8
+</button>
+
+<button class="key"
+onclick="enterNumber(9)">
+9
+</button>
+
+<button class="key"
+onclick="deleteNumber()">
+⌫
+</button>
+
+<button class="key"
+onclick="enterNumber(0)">
+0
+</button>
+
+<button class="key"
+onclick="clearPin()">
+C
+</button>
+
+</div>
+
+<p
+style="font-size:13px;opacity:0.65;">
+Hint: Oru special number 👀
+</p>
+
+</div>
+
+</section>
+
+
+<!-- =================================
+     SCREEN 3
+================================= -->
+
+<section
+class="screen"
+id="scrollScreen">
+
+<div class="box scroll-area">
+
+<h1>
+Veluuu 👀💙
+</h1>
+
+<p>
+Unakaga oru special letter iruku... 📜
+</p>
+
+<div class="closed-scroll">
+
+<div class="scroll-paper"></div>
+
+<div class="roller top"></div>
+
+<div class="roller bottom"></div>
+
+<div class="scroll-seal">
+💌
+</div>
+
+</div>
+
+<h2>
+Open pannalama? 😌💙
+</h2>
+
+<div class="buttons">
+
+<button
+class="yes"
+onclick="openScroll()">
+YES 💙
+</button>
+
+<button
+class="no"
+onclick="showScrollNo()">
+NO 😏
+</button>
+
+</div>
+
+</div>
+
+</section>
+
+
+<!-- =================================
+     SCREEN 4
+     LETTER
+================================= -->
+
+<section
+class="screen"
+id="letterScreen">
+
+<div
+class="open-letter"
+id="openLetter">
+
+<div class="parchment">
+
+<h1>
+Happy Raksha Bandhan Veluuu 💙🪢
+</h1>
+
+<p style="margin-top:25px;">
+Veluuu... 💙
+</p>
+
+<p style="margin-top:20px;">
+
+Nee en kooda porandha thambi illa...
+But naan unna en thambi nu nenachadhu
+just oru joke illa 😌💙
+
+</p>
+
+<p style="margin-top:20px;">
+
+Blood relation illama kooda
+oru person namakku romba close-aa aagalam nu
+nee dhaan prove panniruka 🫂
+
+</p>
+
+<p style="margin-top:20px;">
+
+Namma evlo sanda potalum,
+evlo kalaichalum,
+evlo comedy pannalum 😂
+
+nee always en special thambi dhaan 💙
+
+</p>
+
+<p style="margin-top:20px;">
+
+Un life-la nee aasapadra
+ellame unakku kidaikanum ✨
+
+<br>
+
+Eppovum happy-aa iru...
+
+</p>
+
+<p style="margin-top:25px;">
+
+And one important thing... 😤😂
+
+</p>
+
+<h2 style="margin-top:15px;">
+
+Indha Akka-va mattum
+marandhura koodathu 😌💙
+
+</h2>
+
+<h1
+style="
+margin-top:35px;
+font-size:35px;
+">
+
+Love You Veluuu 💙🫂
+
+</h1>
+
+<p
+style="
+margin-top:20px;
+font-size:20px;
+">
+
+— From Your Favourite Akka 💙
+
+</p>
+
+
+<!-- =================================
+     SONGS
+================================= -->
+
+<div class="song-section">
+
+<h2>
+🎵 Unakkaga Special Songs 💙
+</h2>
+
+<p
+style="
+font-size:15px;
+margin-top:10px;
+color:#073b5c;
+">
+
+Indha rendu songs-um unakkaga da 🫂💙
+
+</p>
+
+
+<div class="song-title">
+🎶 Song 1 — Arariro
+</div>
+
+<audio controls preload="metadata">
+
+<source
+src="arariro.mp3"
+type="audio/mpeg">
+
+Your browser does not support audio.
+
+</audio>
+
+
+<div class="song-title">
+🎶 Song 2 — Arariro Special
+</div>
+
+<audio controls preload="metadata">
+
+<source
+src="arariro2.wav"
+type="audio/wav">
+
+Your browser does not support audio.
+
+</audio>
+
+</div>
+
+
+<!-- =================================
+     3D MEMORIES
+================================= -->
+
+<div class="memory-section">
+
+<h2>
+📸 Our Sweet Memories 💙
+</h2>
+
+<p>
+11 memories... one beautiful bond 🫂
+</p>
+
+
+<div class="memory-stage">
+
+<div class="memory3d"
+id="memory3d">
+
+
+<div class="memory-card">
+
+<img src="photo1.jpg">
+
+<div class="memory-number">
+Memory 1 💙
+</div>
+
+</div>
+
+
+<div class="memory-card">
+
+<img src="photo2.jpg">
+
+<div class="memory-number">
+Memory 2 💙
+</div>
+
+</div>
+
+
+<div class="memory-card">
+
+<img src="photo3.jpg">
+
+<div class="memory-number">
+Memory 3 💙
+</div>
+
+</div>
+
+
+<div class="memory-card">
+
+<img src="photo4.jpg">
+
+<div class="memory-number">
+Memory 4 💙
+</div>
+
+</div>
+
+
+<div class="memory-card">
+
+<img src="photo5.jpg">
+
+<div class="memory-number">
+Memory 5 💙
+</div>
+
+</div>
+
+
+<div class="memory-card">
+
+<img src="photo6.jpg">
+
+<div class="memory-number">
+Memory 6 💙
+</div>
+
+</div>
+
+
+<div class="memory-card">
+
+<img src="photo7.jpg">
+
+<div class="memory-number">
+Memory 7 💙
+</div>
+
+</div>
+
+
+<div class="memory-card">
+
+<img src="photo8.jpg">
+
+<div class="memory-number">
+Memory 8 💙
+</div>
+
+</div>
+
+
+<div class="memory-card">
+
+<img src="photo9.jpg">
+
+<div class="memory-number">
+Memory 9 💙
+</div>
+
+</div>
+
+
+<div class="memory-card">
+
+<img src="photo10.jpg">
+
+<div class="memory-number">
+Memory 10 💙
+</div>
+
+</div>
+
+
+<div class="memory-card">
+
+<img src="photo11.jpg">
+
+<div class="memory-number">
+Memory 11 💙
+</div>
+
+</div>
+
+
+</div>
+
+</div>
+
+
+<div class="memory-buttons">
+
+<button
+class="memory-btn"
+onclick="previousMemory()">
+⬅️
+</button>
+
+<button
+class="memory-btn"
+onclick="nextMemory()">
+➡️
+</button>
+
+</div>
+
+<p
+style="
+font-size:14px;
+margin-top:15px;
+">
+
+Memories automatic-aa change aagum ✨
+
+</p>
+
+</div>
+
+
+<!-- =================================
+     FINAL
+================================= -->
+
+<div class="final-message">
+
+<h2>
+🫂 Forever My Thambi 💙
+</h2>
+
+<p>
+Happy Raksha Bandhan Veluuu ❤️🪢
+</p>
+
+<p>
+Blood relation illa naalum,
+indha bond always special dhaan 💙
+</p>
+
+<h1
+style="
+font-size:30px;
+margin-top:25px;
+">
+
+Love You Thambi 💙
+
+</h1>
+
+</div>
+
+
+</div>
+
+</div>
+
+</section>
+
+
+<!-- =================================
+     POPUP
+================================= -->
+
+<div
+class="popup"
+id="popup">
+
+<div class="popup-box">
+
+<div
+style="
+font-size:70px;
+margin-bottom:15px;
+">
+
+😒🚪
+
+</div>
+
+<h2 id="popupText"></h2>
+
+<button
+onclick="closePopup()"
+style="
+margin-top:25px;
+background:#087bb9;
+color:white;
+">
+
+Seri Seri 😭
+
+</button>
+
+</div>
+
+</div>
+
+
+<script>
+
+/* =================================
+   SCREEN 1 YES
+================================= */
+
+function goToPassword(){
+
+document
+.getElementById("questionScreen")
+.classList
+.remove("active");
+
+document
+.getElementById("passwordScreen")
+.classList
+.add("active");
+
+}
+
+
+/* =================================
+   SCREEN 1 NO
+================================= */
+
+function showNo(){
+
+document
+.getElementById("popupText")
+.innerHTML=
+
+"NO ah? 😒<br><br>"+
+"Seri da... Viji Akka ta po 😤😂";
+
+document
+.getElementById("popup")
+.classList
+.add("show");
+
+}
+
+
+/* =================================
+   CLOSE POPUP
+================================= */
+
+function closePopup(){
+
+document
+.getElementById("popup")
+.classList
+.remove("show");
+
+}
+
+
+/* =================================
+   PIN
+================================= */
+
+let pin="";
+
+const correctPin="0114";
+
+
+function enterNumber(number){
+
+if(pin.length<4){
+
+pin+=number;
+
+updateDots();
+
+}
+
+if(pin.length===4){
+
+setTimeout(checkPin,300);
+
+}
+
+}
+
+
+function updateDots(){
+
+let dots=
+document.querySelectorAll(".dot");
+
+dots.forEach(
+function(dot,index){
+
+if(index<pin.length){
+
+dot.classList.add("filled");
+
+}
+
+else{
+
+dot.classList.remove("filled");
+
+}
+
+});
+
+}
+
+
+function deleteNumber(){
+
+pin=
+pin.slice(0,-1);
+
+updateDots();
+
+}
+
+
+function clearPin(){
+
+pin="";
+
+updateDots();
+
+}
+
+
+/* =================================
+   CHECK PIN
+================================= */
+
+function checkPin(){
+
+if(pin===correctPin){
+
+document
+.getElementById("passwordScreen")
+.classList
+.remove("active");
+
+document
+.getElementById("scrollScreen")
+.classList
+.add("active");
+
+}
+
+else{
+
+document
+.getElementById("popupText")
+.innerHTML=
+
+"Password kooda theriyalaya? 😂<br><br>"+
+"Sari da... onga loose Akka ta po 😒✋";
+
+document
+.getElementById("popup")
+.classList
+.add("show");
+
+pin="";
+
+updateDots();
+
+}
+
+}
+
+
+/* =================================
+   OPEN SCROLL
+================================= */
+
+function openScroll(){
+
+document
+.getElementById("scrollScreen")
+.classList
+.remove("active");
+
+document
+.getElementById("letterScreen")
+.classList
+.add("active");
+
+
+setTimeout(function(){
+
+document
+.getElementById("openLetter")
+.classList
+.add("show");
+
+createConfetti();
+
+},300);
+
+}
+
+
+/* =================================
+   SCROLL NO
+================================= */
+
+function showScrollNo(){
+
+document
+.getElementById("popupText")
+.innerHTML=
+
+"Letter open panna maataya? 😒😂<br><br>"+
+"athan yenga letter lam open pannuviya 😤";
+
+document
+.getElementById("popup")
+.classList
+.add("show");
+
+}
+
+
+/* =================================
+   CONFETTI
+================================= */
+
+function createConfetti(){
+
+for(let i=0;i<100;i++){
+
+let confetti=
+document.createElement("div");
+
+confetti.classList.add("float");
+
+let colors=[
+"#ffffff",
+"#54d5ff",
+"#168dcc",
+"#b8f2ff",
+"#7dd3fc"
+];
+
+confetti.style.background=
+colors[
+Math.floor(
+Math.random()*colors.length
+)
+];
+
+confetti.style.width="10px";
+
+confetti.style.height="10px";
+
+confetti.style.left=
+Math.random()*100+"vw";
+
+confetti.style.animationDuration=
+(Math.random()*3+3)+"s";
+
+document.body.appendChild(confetti);
+
+setTimeout(function(){
+
+confetti.remove();
+
+},7000);
+
+}
+
+}
+
+
+/* =================================
+   FALLING EMOJIS
+================================= */
+
+function createFloat(){
+
+let item=
+document.createElement("div");
+
+item.classList.add("float");
+
+let emojis=[
+"💙",
+"✨",
+"🩵",
+"🤍",
+"💌"
+];
+
+item.innerHTML=
+emojis[
+Math.floor(
+Math.random()*emojis.length
+)
+];
+
+item.style.left=
+Math.random()*100+"vw";
+
+item.style.fontSize=
+(Math.random()*20+15)+"px";
+
+item.style.animationDuration=
+(Math.random()*5+5)+"s";
+
+document.body.appendChild(item);
+
+setTimeout(function(){
+
+item.remove();
+
+},11000);
+
+}
+
+setInterval(createFloat,700);
+
+
+/* =================================
+   3D MEMORY GALLERY
+================================= */
+
+const memories=
+document.querySelectorAll(".memory-card");
+
+let memoryIndex=0;
+
+
+function showMemories(){
+
+memories.forEach(
+function(card,index){
+
+let position=
+(index-memoryIndex+memories.length)
+%memories.length;
+
+
+if(position===0){
+
+card.style.transform=
+"translateZ(180px) scale(1)";
+
+card.style.opacity="1";
+
+card.style.zIndex="20";
+
+}
+
+
+else if(position===1){
+
+card.style.transform=
+"translateX(135px) translateZ(40px) rotateY(-25deg) scale(.82)";
+
+card.style.opacity=".75";
+
+card.style.zIndex="10";
+
+}
+
+
+else if(
+position===memories.length-1
+){
+
+card.style.transform=
+"translateX(-135px) translateZ(40px) rotateY(25deg) scale(.82)";
+
+card.style.opacity=".75";
+
+card.style.zIndex="10";
+
+}
+
+
+else{
+
+card.style.transform=
+"translateZ(-250px) scale(.4)";
+
+card.style.opacity="0";
+
+card.style.zIndex="1";
+
+}
+
+});
+
+}
+
+
+/* =================================
+   NEXT MEMORY
+================================= */
+
+function nextMemory(){
+
+memoryIndex++;
+
+if(memoryIndex>=memories.length){
+
+memoryIndex=0;
+
+}
+
+showMemories();
+
+}
+
+
+/* =================================
+   PREVIOUS MEMORY
+================================= */
+
+function previousMemory(){
+
+memoryIndex--;
+
+if(memoryIndex<0){
+
+memoryIndex=
+memories.length-1;
+
+}
+
+showMemories();
+
+}
+
+
+/* =================================
+   AUTO MEMORY
+================================= */
+
+setInterval(function(){
+
+let letter=
+document.getElementById("letterScreen");
+
+if(
+letter.classList.contains("active")
+){
+
+nextMemory();
+
+}
+
+},3500);
+
+
+/* =================================
+   FIRST MEMORY
+================================= */
+
+showMemories();
+
+</script>
+
+</body>
+</html>
